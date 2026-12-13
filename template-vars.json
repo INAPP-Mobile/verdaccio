@@ -1,0 +1,7 @@
+{
+  "ADMIN_PASSWORD": {
+    "defaultValue": "${{secret(16)}}",
+    "description": "Password for the registry admin user (username: admin). Generated once; keep it safe.",
+    "isOptional": false
+  }
+}
