@@ -17,7 +17,7 @@ What gets deployed:
 - **Closed by default** — registration disabled, read and publish require authentication
 - **Boot-derived wiring** — Railway's injected `$PORT` is honored and the public URL is derived from `RAILWAY_PUBLIC_DOMAIN` on every boot, so tarball URLs match your domain
 
-Log in with `npm login --registry https://your-domain.up.railway.app/` (username `admin`), then publish and install through your registry. For CI, copy the `_authToken` for your registry host from `~/.npmrc` into a CI secret.
+Log in with `npm login --auth-type=legacy --registry https://your-domain.up.railway.app/` (username `admin`), then publish and install through your registry. For CI, copy the `_authToken` for your registry host from `~/.npmrc` into a CI secret.
 
 ## Why Deploy
 

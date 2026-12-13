@@ -23,7 +23,7 @@ What gets deployed:
 
 ```bash
 # log in (username: admin, password: the generated ADMIN_PASSWORD)
-npm login --registry https://your-domain.up.railway.app/
+npm login --auth-type=legacy --registry https://your-domain.up.railway.app/
 
 # publish a private package
 npm publish --registry https://your-domain.up.railway.app/
