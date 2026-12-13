@@ -103,4 +103,4 @@ log:
 EOF
 
 echo "Starting Verdaccio on port ${PORT} (public URL: ${VERDACCIO_PUBLIC_URL:-unset}, max_users: ${MAX_USERS}, access: ${ACCESS})"
-exec /opt/verdaccio/bin/verdaccio --config /tmp/config.yaml --listen "http://0.0.0.0:${PORT}"
+exec verdaccio --config /tmp/config.yaml --listen "http://0.0.0.0:${PORT}"
