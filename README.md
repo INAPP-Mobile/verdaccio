@@ -1,6 +1,6 @@
 # Verdaccio
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/verdaccio?utm_campaign=verdaccio)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/verdaccio-2?utm_campaign=verdaccio)
 
 ![Verdaccio web UI](assets/verdaccio-screenshot.jpg)
 
